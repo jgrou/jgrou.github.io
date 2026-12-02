@@ -5,6 +5,10 @@ permalink: /resume/
 ---
 For a complete overview, check my [LinkedIn](https://www.linkedin.com/in/jasper-rou/)
 
+**Quant Analyst** \
+December 2025 – present \
+Mathrix
+
 **Quant Researcher** \
 September 2025 – August 2026 \
 Da Vinci
