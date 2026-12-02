@@ -6,7 +6,7 @@ permalink: /resume/
 For a complete overview, check my [LinkedIn](https://www.linkedin.com/in/jasper-rou/)
 
 **Quant Analyst** \
-December 2025 – present \
+December 2026 – present \
 Mathrix
 
 **Quant Researcher** \
